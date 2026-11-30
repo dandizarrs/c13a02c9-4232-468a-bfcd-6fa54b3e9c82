@@ -1,0 +1,4 @@
+1796053858s 1 https://dandiarchive.s3.amazonaws.com/zarr/c13a02c9-4232-468a-bfcd-6fa54b3e9c82/extensions/templates/average/.zarray?versionId=12xZXgTdA1YxSC3IG5LytSKvdqEUBalm
+1796053858s 1 https://api.dandiarchive.org/api/zarr/c13a02c9-4232-468a-bfcd-6fa54b3e9c82/files?prefix=extensions%2Ftemplates%2Faverage%2F.zarray&download=true
+1796053859s 1 https://dandiarchive.s3.amazonaws.com/zarr/c13a02c9-4232-468a-bfcd-6fa54b3e9c82/extensions/templates/std/.zarray?versionId=2c_07GV5.o73.Zwnfbt3AzT_KUV14N.I
+1796053859s 1 https://api.dandiarchive.org/api/zarr/c13a02c9-4232-468a-bfcd-6fa54b3e9c82/files?prefix=extensions%2Ftemplates%2Fstd%2F.zarray&download=true
